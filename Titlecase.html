@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Title Case</title>
+</head>
+<body>
+
+<h1>Convert String to Title Case</h1>
+
+<script>
+
+let str = "pYtHoN PrOgRaMmInG";
+
+let result = str.toLowerCase().replace(/\b\w/g, function(ch) {
+    return ch.toUpperCase();
+});
+
+console.log("Original String :", str);
+console.log("Title Case :", result);
+
+</script>
+
+</body>
+</html>
